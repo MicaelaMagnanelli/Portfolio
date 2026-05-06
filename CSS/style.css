@@ -1,6 +1,10 @@
-body {
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     /* Ajusta el nombre de tu archivo de imagen aquí */
     background-image: url("../Imagenes/Fondo_de_pantalla/FondoEspanol.png"); 
     background-size: cover;        /* Cubre toda la pantalla */
@@ -154,12 +158,12 @@ body {
     left: 50%;
     transform: translateX(-50%);
     width: auto;
-    max-width: 90%; /* Evita que toque los bordes en el celu[cite: 7] */
+    max-width: 90%; /* Evita que toque los bordes en pantallas chicas */
 }
 
 /* Ajuste de iconos para Celular */
 .dock-icon {
-    width: 50px; /* Tamaño reducido para móvil[cite: 7] */
+    width: 50px; /* Tamano reducido para movil */
     height: 50px;
     transition: transform 0.2s ease;
 }
@@ -181,11 +185,11 @@ body {
 /* Manejo del Tooltip en Celular */
 @media (max-width: 768px) {
     .tooltip {
-        display: none !important; /* Los tooltips suelen molestar en táctil[cite: 7] */
+        display: none !important; /* Los tooltips molestan en tactil */
     }
     
     .dock-icon:active {
-        transform: scale(1.1); /* Feedback visual al tocar[cite: 7] */
+        transform: scale(1.1); /* Feedback visual al tocar */
     }
 
     /* Ajuste específico para el icono de Mail con notificación */
@@ -321,18 +325,7 @@ body {
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
 }
 
-/* Ajuste del botón de cierre para que no flote en cualquier lado */
-.close-btn {
-    position: absolute;
-    top: -40px; 
-    right: 0;
-    color: #fff;
-    font-size: 35px;
-    text-decoration: none;
-    line-height: 1;
-}
-
-/* Botón de cerrar */
+/* Boton de cerrar */
 .close-btn {
     position: absolute;
     top: 0px;
