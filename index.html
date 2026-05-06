@@ -1,12 +1,110 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <meta http-equiv="refresh" content="0; url=home.html">
+
+    <!-- Fuentes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Georama:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--CSS-->
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
+
 <body>
-    <p>Redirigiendo a <a href="home.html">home.html</a>...</p>
+    <header>
+        <div id="desktop">
+            <div id="top-bar">
+                <a href="index.html" id="menu-logo">
+                    <img src="Imagenes/Fondo_de_pantalla/Foto de p/Logo MM (BLANCO) SIN FONDO.png" alt="Logo">
+                    <span>Mi Portfolio</span>
+                </a>
+
+                <div class="menu-toggle" aria-label="Abrir menú" role="button">
+                    <span></span><span></span><span></span>
+                </div>
+
+                <nav>
+                    <ul class="main-menu">
+                        <li class="has-submenu">
+                            <div class="menu-item">
+                                <span>Sobre mí</span>
+                                <span class="expand-icon">v</span>
+                            </div>
+                            <ul class="submenu">
+                                <li><a href="#carta-info">Información</a></li>
+                                <li><a href="https://www.instagram.com/mica_magna/" target="_blank">Instagram</a></li>
+                                <li><a href="https://ar.linkedin.com/in/micaela-magnanelli-57b823176"
+                                        target="_blank">LinkedIn</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <div class="menu-item">
+                                <span>Trabajos</span>
+                                <span class="expand-icon">v</span>
+                            </div>
+                            <ul class="submenu">
+                                <li><a href="corto.html">Corto</a></li>
+                                <li><a href="3D.html">3D</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#cv-modal">Descargar CV</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!--CARTA -->
+        <div id="carta-info" class="modal-container">
+            <div class="modal-content">
+                <a href="#" class="close-btn">✕</a>
+                <img src="Imagenes/Fondo_de_pantalla/ESPAÑOL Carta.png" alt="Carta de Presentación" class="img-carta">
+            </div>
+        </div>
+
+        <!--CV -->
+        <div id="cv-modal" class="modal-container">
+            <div class="modal-content cv-modal-content">
+                <a href="#" class="close-btn">✕</a>
+                <img id="cv-image" src="Imagenes/MicaelaMagnanelli (ES).png" alt="Vista previa Curriculum Vitae">
+
+                <a href="Imagenes/MicaelaMagnanelli (ES).png" class="download-button" download>
+                    ⬇ Descargar CV
+                </a>
+            </div>
+        </div>
+
+        <div id="dock">
+            <a href="corto.html" class="dock-icon">
+                <img src="Imagenes/Fondo_de_pantalla/Dock/AppVideo.png" alt="Video">
+                <div class="tooltip">Corto</div>
+            </a>
+
+            <a href="3D.html" class="dock-icon">
+                <img src="Imagenes/Fondo_de_pantalla/Dock/Logo 3D@3x.png" alt="3D">
+                <div class="tooltip">3D</div>
+            </a>
+
+            <div class="dock-icon" id="email-icon">
+                <a href="mailto:mica_magna@hotmail.com"
+                    style="text-decoration: none; display: block; position: relative;">
+                    <img src="Imagenes/Fondo_de_pantalla/Dock/Email/Email con correo 3.png" alt="Email"
+                        class="email-base">
+                    <img src="Imagenes/Fondo_de_pantalla/Dock/Email/Notificacion.png" alt="Notificación"
+                        class="email-notification">
+                    <div class="tooltip">Mail</div>
+                </a>
+            </div>
+        </div>
+    </main>
 </body>
+
 </html>
