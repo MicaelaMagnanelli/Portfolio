@@ -8,7 +8,7 @@ Para este proyecto, desarrollé una experiencia de navegación inspirada en la i
 
 ## Micaela Magnanelli 
 
-- [@octokatherine](https://www.github.com/octokatherine)
+- [@micaelamagnanelli](https://github.com/MicaelaMagnanelli)
 
 ## Color Reference
 
