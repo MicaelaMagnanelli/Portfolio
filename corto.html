@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Corto</title>
+
+    <!--Fuentes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Georama:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--CSS-->
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<body>
+    <header>
+        <div id="desktop">
+            <div id="top-bar">
+                <a href="home.html" id="menu-logo">
+                    <img src="Imagenes/Fondo_de_pantalla/Foto de p/Logo MM (BLANCO) SIN FONDO.png" alt="Logo">
+                    <span>Mi Portfolio</span>
+                </a>
+
+                <!-- Menú -->
+                <nav>
+                    <ul class="main-menu">
+                        <li class="has-submenu">
+                            <div class="menu-item">
+                                <span>Sobre mí</span>
+                                <span class="expand-icon">v</span>
+                            </div>
+                            <ul class="submenu">
+                                <li><a href="#carta-info">Información</a></li>
+                                <li><a href="https://www.instagram.com/mica_magna/" target="_blank">Instagram</a></li>
+                                <li><a href="https://ar.linkedin.com/in/micaela-magnanelli-57b823176"
+                                        target="_blank">LinkedIn</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <div class="menu-item">
+                                <span>Trabajos</span>
+                                <span class="expand-icon">v</span>
+                            </div>
+                            <ul class="submenu">
+                                <li><a href="corto.html">Corto</a></li>
+                                <li><a href="3D.html">3D</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#cv-modal">Descargar CV</a></li>
+                    </ul>
+                </nav>
+            </div>
+    </header>
+    
+    <main>
+        <div id="main-container">
+            <div id="info-container">
+
+                <!-- Video -->
+                <div class="video-wrapper">
+                    <video id="video-player" controls>
+                        <source src="Imagenes/Corto/Espejo.mp4" type="video/mp4" />
+                    </video>
+                </div>
+
+                <!-- Texto debajo -->
+                <div class="text-content">
+                    <h2>Espejo</h2>
+                    <p>
+                        Este cortometraje animado explora el conflicto interno de una joven cuyo autopercepto corporal
+                        está distorsionado por mandatos sociales. En lugar de cifras, su balanza emite juicios:
+                        “INSUFICIENTE”, “CASI” y “FALTA”, simbolizando la crítica constante y la presión que enfrenta.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!--CARTA-->
+        <div id="carta-info" class="modal-container">
+            <div class="modal-content">
+                <a href="#" class="close-btn">✕</a>
+                <img src="Imagenes/Fondo_de_pantalla/ESPAÑOL Carta.png" alt="Carta de Presentación" class="img-carta">
+            </div>
+        </div>
+
+        <!--CV-->
+        <div id="cv-modal" class="modal-container">
+            <div class="modal-content cv-modal-content">
+                <a href="#" class="close-btn">✕</a>
+                <img id="cv-image" src="Imagenes/MicaelaMagnanelli (ES).png" alt="Vista previa Curriculum Vitae">
+
+                <a href="Imagenes/MicaelaMagnanelli (ES).png" class="download-button" download>
+                    ⬇ Descargar CV
+                </a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

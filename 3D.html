@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | 3D</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Georama:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--CSS -->
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<body>
+    <header>
+        <div id="desktop">
+            <div id="top-bar">
+                <a href="home.html" id="menu-logo">
+                    <img src="Imagenes/Fondo_de_pantalla/Foto de p/Logo MM (BLANCO) SIN FONDO.png" alt="Logo">
+                    <span>Mi Portfolio</span>
+                </a>
+                <!-- Hamburguesa (solo móvil) -->
+                <input type="checkbox" id="hamburger" class="hamburger-checkbox">
+                <label for="hamburger" class="hamburger-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <!-- Menú -->
+                <nav>
+                    <ul class="main-menu">
+                        <li class="has-submenu">
+                            <div class="menu-item">
+                                <span>Sobre mí</span>
+                                <span class="expand-icon">v</span>
+                            </div>
+                            <ul class="submenu">
+                                <li><a href="#carta-info">Información</a></li>
+                                <li><a href="https://www.instagram.com/mica_magna/" target="_blank">Instagram</a></li>
+                                <li><a href="https://ar.linkedin.com/in/micaela-magnanelli-57b823176"
+                                        target="_blank">LinkedIn</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <div class="menu-item">
+                                <span>Trabajos</span>
+                                <span class="expand-icon">v</span>
+                            </div>
+                            <ul class="submenu">
+                                <li><a href="corto.html">Corto</a></li>
+                                <li><a href="3D.html">3D</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#cv-modal">Descargar CV</a></li>
+                    </ul>
+                </nav>
+            </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="model-container" style="width:60%;">
+                <iframe id="modelViewer" src="https://sketchfab.com/models/db3242ad9fb64f2d9f3694bb45edd6f3/embed"
+                    style="width: 100%; height: 500px; border: 0;"></iframe>
+            </div>
+
+            <div class="text-section">
+                <h1>Stand Rare Beauty</h1>
+                <p>Este proyecto académico de Modelado 3D, desarrollado íntegramente en Blender, consistió en el diseño
+                    conceptual de un stand de marca Rare Beauty para un evento de lanzamiento de producto. La consigna
+                    principal fue fusionar la identidad visual de la marca elegida con una estructura dinámica y
+                    funcional. El diseño garantiza un flujo eficiente de visitantes con múltiples puntos de acceso y
+                    está optimizado para albergar diversas actividades experienciales e interactivas, transformando el
+                    stand en un punto focal atractivo durante el evento.</p>
+                <!-- POSTERS -->
+                <div class="poster-section">
+                    <h2>Posters 3D</h2>
+                    <div class="poster-grid">
+                        <a href="#modal1" class="poster-link">
+                            <img src="Imagenes/TRES D/Op1.png" alt="Poster 1">
+                        </a>
+                        <a href="#modal2" class="poster-link">
+                            <img src="Imagenes/TRES D/Op2.png" alt="Poster 2">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--POSTER OP 1-->
+        <div id="modal1" class="modal-overlay">
+            <div class="modal-content">
+                <a href="#!" class="close-btn">&times;</a>
+                <img src="Imagenes/TRES D/Op1.png" alt="Render 1 Full">
+            </div>
+        </div>
+
+        <!--POSTER OP 2-->
+        <div id="modal2" class="modal-overlay">
+            <div class="modal-content">
+                <a href="#!" class="close-btn">&times;</a>
+                <img src="Imagenes/TRES D/Op2.png" alt="Render 2 Full">
+            </div>
+        </div>
+    </main>
+
+    <!--CARTA-->
+    <div id="carta-info" class="modal-container">
+        <div class="modal-content">
+            <a href="#" class="close-btn">✕</a>
+            <img src="Imagenes/Fondo_de_pantalla/ESPAÑOL Carta.png" alt="Carta de Presentación" class="img-carta">
+        </div>
+    </div>
+
+    <!--CV-->
+    <div id="cv-modal" class="modal-container">
+        <div class="modal-content cv-modal-content">
+            <a href="#" class="close-btn">✕</a>
+
+            <img id="cv-image" src="Imagenes/MicaelaMagnanelli (ES).png" alt="Vista previa Curriculum Vitae">
+
+            <a href="Imagenes/MicaelaMagnanelli (ES).png" class="download-button" download>
+                ⬇ Descargar CV
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>
